@@ -1,5 +1,5 @@
-const BOT_TOKEN = "8361020073:AAFfPXu1trr71fxQXKVA0xU5WX_f9z8IN6Y"
-const CHAT_ID = "5219969216"
+const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN || "8361020073:AAFfPXu1trr71fxQXKVA0xU5WX_f9z8IN6Y"
+const CHAT_ID = process.env.TELEGRAM_CHAT_ID || "5219969216"
 
 export async function sendTelegramNotification(message: string) {
   try {
